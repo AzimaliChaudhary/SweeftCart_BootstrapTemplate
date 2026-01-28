@@ -1,0 +1,54 @@
+html {
+  scroll-padding-top: 100px; 
+  scroll-behavior: smooth;
+}
+h2{
+    text-decoration: underline;  
+    text-decoration-thickness: 3px;  
+}
+.product-card img{
+    transition: 0.3s;
+}
+.product-card img:hover{
+    transform: scale(0.9);   
+}
+.about-card{
+    transition: 0.3s;
+}
+.about-card:hover{
+    transform: scale(1.05);
+}
+.carousel-item {
+    position: relative;
+}
+.carousel-item img {
+    position: relative;
+    z-index: 1;
+}
+.home-img::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 2;
+    pointer-events: none;
+}
+.carousel-caption,
+.carousel-control-prev,
+.carousel-control-next{
+    position: absolute;
+    z-index: 3;
+}
+.carousel-indicators{
+    z-index: 4;
+}
+.team-card{
+    overflow: hidden;
+}
+.img-team{
+    transition: 0.3s;
+}
+.img-team:hover{
+    transform: scale(1.05);
+}
+
